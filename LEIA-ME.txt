@@ -1,0 +1,23 @@
+LIVRO DO TFT - Set 19 (Prismatic Tour)
+======================================
+
+COMO ABRIR
+Dê dois cliques em index.html. Abre no navegador e funciona sem internet:
+imagens, fontes e textos estão todos nesta pasta.
+
+O QUE TEM AQUI
+index.html   a página
+site.js      monta os capítulos
+book.js      todo o texto (histórias, bandas, cartas, encontros, glossário)
+data.js      dados do jogo (campeões, traits, comps, itens)
+img/         retratos, itens, ícones de traits e de cartas (arte da Riot Games)
+fonts/       fontes Big Shoulders Display e Figtree (licença SIL Open Font License)
+
+COLOCAR NA INTERNET (opcional, na SUA conta)
+- Netlify Drop: entre em app.netlify.com/drop e arraste esta pasta inteira.
+- GitHub Pages: crie um repositório, envie os arquivos desta pasta e ative
+  Pages em Settings > Pages.
+Os dois são gratuitos e o site fica em seu nome.
+
+Projeto de fã, sem relação com a Riot Games. Teamfight Tactics, League of Legends,
+os nomes e as imagens dos campeões, itens e cartas pertencem à Riot Games, Inc.
